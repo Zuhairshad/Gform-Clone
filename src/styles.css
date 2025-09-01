@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --accent: #4f46e5; }
+.scrollbar-thin::-webkit-scrollbar{height:6px;width:6px}.scrollbar-thin::-webkit-scrollbar-thumb{border-radius:9999px;background:rgb(203 213 225)}
+.accent { color: var(--accent) }
+.bg-accent { background-color: var(--accent) }
+.ring-accent { --tw-ring-color: var(--accent) }
